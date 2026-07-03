@@ -12,7 +12,8 @@ wxEND_EVENT_TABLE()
 
 MainWindow::MainWindow() : wxFrame(nullptr, wxID_ANY, "Calculator", wxDefaultPosition, wxSize(500, 500))
 {
-	display = new wxTextCtrl(this, wxID_ANY, "", wxDefaultPosition, wxDefaultSize, wxTE_RIGHT); //Text display for input
+	display = new wxTextCtrl(this, wxID_ANY, "", wxDefaultPosition, wxSize(-1, 60), wxTE_RIGHT); //Text display for input
+	display->SetFont(wxFont(24, wxFONTFAMILY_DEFAULT, wxFONTSTYLE_NORMAL, wxFONTWEIGHT_NORMAL));
 
 	//sizer for main window and button grid
 	wxBoxSizer* mainSizer = new wxBoxSizer(wxVERTICAL);//main window sizer
